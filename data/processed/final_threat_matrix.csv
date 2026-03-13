@@ -1,0 +1,21 @@
+fda_chemical_name,cas_number,ca_prop65_warning,epa_oral_toxicity,epa_inhalation_toxicity,epa_cancer_assessment,who_iarc_classification,prop65_flag,epa_oral_flag,epa_inhalation_flag,epa_cancer_flag,iarc_flag,conflict_score,eu_efsa_status
+" Methyl acrylate, monomeric (packaging)",96-33-3,cancer,No Data,No Data,D (Not classifiable as to human carcinogenicity),2B,1,0,0,1,1,3,Unregulated/Unknown
+ Butylated Hydroxyanisole (BHA),25013-16-5,cancer,No Data,No Data,Unassessed,2B,1,0,0,0,1,2,Regulated (Has E-Number)
+" Ethyl acrylate, monomeric (packaging)",140-88-5,cancer,No Data,No Data,Unassessed,2B,1,0,0,0,1,2,Unregulated/Unknown
+ Nickel (elemental),7440-02-0,cancer,No Data,No Data,Unassessed,2B,1,0,0,0,1,2,Unregulated/Unknown
+ Sulfur dioxide,7446-09-5,developmental,No Data,No Data,Unassessed,3,1,0,0,0,1,2,Regulated (Has E-Number)
+ Silicon dioxides,14808-60-7,Not Listed,No Data,No Data,Unassessed,1,0,0,0,0,1,1,Regulated (Has E-Number)
+ Caffeine,58-08-2,Not Listed,No Data,No Data,Unassessed,3,0,0,0,0,1,1,Unregulated/Unknown
+ Carrageenan,9000-07-1,Not Listed,No Data,No Data,Unassessed,3,0,0,0,0,1,1,Regulated (Has E-Number)
+ Tannic acid (hydrolyzable gallotannins),1401-55-4,Not Listed,No Data,No Data,Unassessed,3,0,0,0,0,1,1,Unregulated/Unknown
+ Mustard and Oil of Mustard (Brown and Yellow),57-06-7,Not Listed,No Data,No Data,Unassessed,3,0,0,0,0,1,1,Unregulated/Unknown
+ Allyl isothiocyanate,57-06-7,Not Listed,No Data,No Data,Unassessed,3,0,0,0,0,1,1,Unregulated/Unknown
+ Ferric oxide (packaging),1309-37-1,Not Listed,No Data,No Data,Unassessed,3,0,0,0,0,1,1,Regulated (Has E-Number)
+ Ferric oxide,1309-37-1,Not Listed,No Data,No Data,Unassessed,3,0,0,0,0,1,1,Regulated (Has E-Number)
+ Hydrogen peroxide,7722-84-1,Not Listed,No Data,No Data,Unassessed,3,0,0,0,0,1,1,Unregulated/Unknown
+ Butylated Hydroxytoluene (BHT),128-37-0,Not Listed,No Data,No Data,Unassessed,3,0,0,0,0,1,1,Regulated (Has E-Number)
+ Talc (basic magnesium silicate),14807-96-6,Not Listed,No Data,No Data,Unassessed,2A,0,0,0,0,1,1,Unregulated/Unknown
+ Hydrochloric acid,7647-01-0,Not Listed,No Data,Respiratory,Unassessed,3,0,0,1,0,1,1,Regulated (Has E-Number)
+ Benzoic Acid,65-85-0,Not Listed,Other,No Data,D (Not classifiable as to human carcinogenicity),Unclassified,0,1,0,1,0,2,Regulated (Has E-Number)
+ Copper (cupric) gluconate,7440-50-8,Not Listed,No Data,No Data,D (Not classifiable as to human carcinogenicity),Unclassified,0,0,0,1,0,1,Unregulated/Unknown
+ Urea,57-13-6,Not Listed,No Data,No Data,Inadequate information to assess carcinogenic potential,Unclassified,0,0,0,1,0,1,Regulated (Has E-Number)

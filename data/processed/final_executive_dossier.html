@@ -1,0 +1,363 @@
+
+<html>
+<head>
+    <title>Target Package</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #121212; color: #e0e0e0; margin: 0; padding: 20px; }
+        .container { max-width: 1200px; margin: auto; background: #1e1e1e; padding: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); border-top: 5px solid #d9534f; border-radius: 8px; }
+        h1 { color: #d9534f; border-bottom: 2px solid #333; padding-bottom: 10px; text-transform: uppercase; letter-spacing: 1px; }
+        h2 { color: #ffffff; margin-top: 40px; border-bottom: 1px solid #444; padding-bottom: 5px; }
+        h3 { color: #d9534f; margin-top: 0; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 0.9em; }
+        th, td { border: 1px solid #444; padding: 12px; text-align: left; }
+        th { background-color: #2a2a2a; color: #d9534f; text-transform: uppercase; }
+        tr:nth-child(even) { background-color: #242424; }
+        tr:hover { background-color: #333; }
+        .executive-summary, .methodology { background: #2a2a2a; padding: 20px; border-left: 5px solid #d9534f; margin-bottom: 30px; font-size: 1.0em; line-height: 1.6; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1Target Package Dossier</h1>
+
+        <div class="executive-summary">
+            <h3>Executive Summary: Regulatory Compartmentalization</h3>
+            <p><strong>Hypothesis:</strong> Food companies avoid regulatory responsibility by shifting hazardous chemicals to packaging manufacturers. There is a critical regulatory compartmentalization across food safety and industrial emissions systems.</p>
+            <p>This dossier isolates the intersection of FDA "Generally Recognized As Safe" (GRAS) packaging chemistry with EPA/IARC carcinogen classifications. The data indicates that high-toxicity elements (e.g., Methyl acrylate, Ethyl acrylate) are heavily emitted at the manufacturing level (NAICS 322/326) prior to entering the food supply chain as finished contact materials.</p>
+        </div>
+
+        <div class="methodology">
+            <h3>Methodology & Threat Scoring</h3>
+            <ul>
+                <li><strong>Conflict Score:</strong> A cumulative integer (0-4) representing multi-agency contradiction. A score increases by 1 for each conflicting hazard flag triggered across CA Prop 65, EPA IRIS, and WHO IARC databases against an FDA GRAS chemical.</li>
+                <li><strong>Hazard vs. Exposure Limitation:</strong> IARC classifications and Prop 65 listings are <em>hazard-based</em>. They confirm carcinogenic potential. This audit currently models the industrial supply chain flow, not the final <em>exposure-based</em> migration limits (ppm &rarr; mg/kg food ingestion).</li>
+            </ul>
+        </div>
+
+        <h2>1. The Direct Threat Matrix (Top Regulatory Anomalies)</h2>
+        <table border="1" class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>fda_chemical_name</th>
+      <th>cas_number</th>
+      <th>conflict_score</th>
+      <th>ca_prop65_warning</th>
+      <th>who_iarc_classification</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Methyl acrylate, monomeric (packaging)</td>
+      <td>96-33-3</td>
+      <td>3</td>
+      <td>cancer</td>
+      <td>2B</td>
+    </tr>
+    <tr>
+      <td>Butylated Hydroxyanisole (BHA)</td>
+      <td>25013-16-5</td>
+      <td>2</td>
+      <td>cancer</td>
+      <td>2B</td>
+    </tr>
+    <tr>
+      <td>Ethyl acrylate, monomeric (packaging)</td>
+      <td>140-88-5</td>
+      <td>2</td>
+      <td>cancer</td>
+      <td>2B</td>
+    </tr>
+    <tr>
+      <td>Nickel (elemental)</td>
+      <td>7440-02-0</td>
+      <td>2</td>
+      <td>cancer</td>
+      <td>2B</td>
+    </tr>
+    <tr>
+      <td>Sulfur dioxide</td>
+      <td>7446-09-5</td>
+      <td>2</td>
+      <td>developmental</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>Benzoic Acid</td>
+      <td>65-85-0</td>
+      <td>2</td>
+      <td>Not Listed</td>
+      <td>Unclassified</td>
+    </tr>
+    <tr>
+      <td>Caffeine</td>
+      <td>58-08-2</td>
+      <td>1</td>
+      <td>Not Listed</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>Silicon dioxides</td>
+      <td>14808-60-7</td>
+      <td>1</td>
+      <td>Not Listed</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Tannic acid (hydrolyzable gallotannins)</td>
+      <td>1401-55-4</td>
+      <td>1</td>
+      <td>Not Listed</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>Mustard and Oil of Mustard (Brown and Yellow)</td>
+      <td>57-06-7</td>
+      <td>1</td>
+      <td>Not Listed</td>
+      <td>3</td>
+    </tr>
+  </tbody>
+</table>
+
+        <h2>2. The Packaging Vector (Toxicity Source: NAICS 322/326)</h2>
+        <table border="1" class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Target_Chemical</th>
+      <th>Threat_Level</th>
+      <th>Facility_Name</th>
+      <th>Parent_Company</th>
+      <th>City</th>
+      <th>State</th>
+      <th>NAICS_Code</th>
+      <th>Total_Releases</th>
+      <th>Unit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Methyl acrylate, monomeric (packaging)</td>
+      <td>3</td>
+      <td>POLYVANTIS SANFORD LLC</td>
+      <td>No Data</td>
+      <td>SANFORD</td>
+      <td>ME</td>
+      <td>326113</td>
+      <td>152.04</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Methyl acrylate, monomeric (packaging)</td>
+      <td>3</td>
+      <td>ROEHM AMERICA LLC</td>
+      <td>No Data</td>
+      <td>OSCEOLA</td>
+      <td>AR</td>
+      <td>326113</td>
+      <td>144.00</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Methyl acrylate, monomeric (packaging)</td>
+      <td>3</td>
+      <td>ARLON GRAPHICS LLC</td>
+      <td>FLEXCON CO INC</td>
+      <td>PLACENTIA</td>
+      <td>CA</td>
+      <td>326113</td>
+      <td>55.00</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Ethyl acrylate, monomeric (packaging)</td>
+      <td>2</td>
+      <td>PLASKOLITE SOUTH LLC</td>
+      <td>PLASKOLITE LLC</td>
+      <td>OLIVE BRANCH</td>
+      <td>MS</td>
+      <td>326113</td>
+      <td>250.00</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Ethyl acrylate, monomeric (packaging)</td>
+      <td>2</td>
+      <td>AVERY DENNISON - BUILDING 11</td>
+      <td>AVERY DENNISON CORP</td>
+      <td>PAINESVILLE</td>
+      <td>OH</td>
+      <td>322220</td>
+      <td>55.00</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Copper (cupric) gluconate</td>
+      <td>1</td>
+      <td>DART CONTAINER OF MICHIGAN LLC</td>
+      <td>DART CONTAINER CORP</td>
+      <td>MASON</td>
+      <td>MI</td>
+      <td>326140</td>
+      <td>35.26</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Copper (cupric) gluconate</td>
+      <td>1</td>
+      <td>NEW WINCUP HOLDINGS INC.</td>
+      <td>WINCUP INC.</td>
+      <td>PHOENIX</td>
+      <td>AZ</td>
+      <td>326140</td>
+      <td>0.00</td>
+      <td>Pounds</td>
+    </tr>
+  </tbody>
+</table>
+
+        <h2>3. The Food Sector (Assembly Points: NAICS 311/312)</h2>
+        <table border="1" class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Target_Chemical</th>
+      <th>Threat_Level</th>
+      <th>Facility_Name</th>
+      <th>Parent_Company</th>
+      <th>City</th>
+      <th>State</th>
+      <th>Industry_Sector</th>
+      <th>NAICS_Code</th>
+      <th>Total_Releases</th>
+      <th>Unit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Nickel (elemental)</td>
+      <td>2</td>
+      <td>CARGILL INC</td>
+      <td>CARGILL INC</td>
+      <td>SIDNEY</td>
+      <td>OH</td>
+      <td>Food</td>
+      <td>311225</td>
+      <td>17454.00</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Nickel (elemental)</td>
+      <td>2</td>
+      <td>ROQUETTE AMERICA INC</td>
+      <td>ROQUETTE FRERES</td>
+      <td>KEOKUK</td>
+      <td>IA</td>
+      <td>Food</td>
+      <td>311221</td>
+      <td>1006.00</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Nickel (elemental)</td>
+      <td>2</td>
+      <td>AG PROCESSING INC</td>
+      <td>AG PROCESSING INC</td>
+      <td>SAINT JOSEPH</td>
+      <td>MO</td>
+      <td>Food</td>
+      <td>311225</td>
+      <td>333.00</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Nickel (elemental)</td>
+      <td>2</td>
+      <td>BUNGE N.A. (EAST) L.L.C.</td>
+      <td>BUNGE N.A. INC</td>
+      <td>DECATUR</td>
+      <td>IN</td>
+      <td>Food</td>
+      <td>311224</td>
+      <td>64.46</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Nickel (elemental)</td>
+      <td>2</td>
+      <td>BRAKEBUSH BROTHERS</td>
+      <td>No Data</td>
+      <td>MOCKSVILLE</td>
+      <td>NC</td>
+      <td>Food</td>
+      <td>311615</td>
+      <td>0.00</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Nickel (elemental)</td>
+      <td>2</td>
+      <td>TYSON FRESH MEATS INC</td>
+      <td>TYSON FOODS INC</td>
+      <td>DAKOTA CITY</td>
+      <td>NE</td>
+      <td>Food</td>
+      <td>311611</td>
+      <td>0.00</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Nickel (elemental)</td>
+      <td>2</td>
+      <td>MCCAIN FOODS USA INC</td>
+      <td>MCCAIN FOODS USA INC</td>
+      <td>EASTON</td>
+      <td>ME</td>
+      <td>Food</td>
+      <td>311411</td>
+      <td>0.00</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Nickel (elemental)</td>
+      <td>2</td>
+      <td>TYSON FARMS INC.</td>
+      <td>TYSON FOODS INC</td>
+      <td>FOREST</td>
+      <td>MS</td>
+      <td>Food</td>
+      <td>311613</td>
+      <td>0.00</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Nickel (elemental)</td>
+      <td>2</td>
+      <td>TYSON FRESH MEATS INC. MADISON NEBRASKA</td>
+      <td>TYSON FOODS INC</td>
+      <td>MADISON</td>
+      <td>NE</td>
+      <td>Food</td>
+      <td>311613</td>
+      <td>0.00</td>
+      <td>Pounds</td>
+    </tr>
+    <tr>
+      <td>Nickel (elemental)</td>
+      <td>2</td>
+      <td>TYSON FARMS INC. RIVER VALLEY INGREDIENTS - HANCEVILLE</td>
+      <td>TYSON FOODS INC</td>
+      <td>HANCEVILLE</td>
+      <td>AL</td>
+      <td>Food</td>
+      <td>311613</td>
+      <td>0.00</td>
+      <td>Pounds</td>
+    </tr>
+  </tbody>
+</table>
+
+        <div style="margin-top: 50px; font-size: 0.8em; color: #555; text-align: center; font-family: monospace;">
+            // AUTOMATED CIVIC AUDIT PROTOCOL //
+        </div>
+    </div>
+</body>
+</html>

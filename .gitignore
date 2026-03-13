@@ -1,0 +1,19 @@
+# Ignore the virtual environment
+venv/
+
+# Ignore the local DuckDB database files
+*.db
+*.db.wal
+
+# Ignore all raw data
+data/raw/*
+
+# Track processed intelligence and HTML reports
+!data/processed/
+!data/processed/*.csv
+!data/processed/*.html
+!data/processed/*.png
+
+# Ignore Jupyter checkpoint trash
+.ipynb_checkpoints/
+__pycache__/

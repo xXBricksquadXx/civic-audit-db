@@ -1,0 +1,8 @@
+Target_Chemical,Threat_Level,Facility_Name,Parent_Company,City,State,NAICS_Code,Total_Releases,Unit
+" Methyl acrylate, monomeric (packaging)",3,POLYVANTIS SANFORD LLC,NA,SANFORD,ME,326113,152.040,Pounds
+" Methyl acrylate, monomeric (packaging)",3,ROEHM AMERICA LLC,NA,OSCEOLA,AR,326113,144.000,Pounds
+" Methyl acrylate, monomeric (packaging)",3,ARLON GRAPHICS LLC,FLEXCON CO INC,PLACENTIA,CA,326113,55.000,Pounds
+" Ethyl acrylate, monomeric (packaging)",2,PLASKOLITE SOUTH LLC,PLASKOLITE LLC,OLIVE BRANCH,MS,326113,250.000,Pounds
+" Ethyl acrylate, monomeric (packaging)",2,AVERY DENNISON - BUILDING 11,AVERY DENNISON CORP,PAINESVILLE,OH,322220,55.000,Pounds
+ Copper (cupric) gluconate,1,DART CONTAINER OF MICHIGAN LLC,DART CONTAINER CORP,MASON,MI,326140,35.260,Pounds
+ Copper (cupric) gluconate,1,NEW WINCUP HOLDINGS INC.,WINCUP INC.,PHOENIX,AZ,326140,0.000,Pounds
